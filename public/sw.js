@@ -55,7 +55,7 @@ function comPrazo(promessa, ms) {
 const PAGINA_OFFLINE = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Panela</title>
-<style>body{margin:0;display:flex;min-height:100vh;align-items:center;justify-content:center;
+<style>body{margin:0;display:flex;min-height:100dvh;align-items:center;justify-content:center;
 background:#14100E;color:#F4F0EA;font-family:-apple-system,system-ui,sans-serif;text-align:center}
 div{padding:24px;max-width:320px}button{margin-top:16px;padding:12px 20px;border:0;border-radius:12px;
 background:#DA680D;color:#fff;font-size:16px}</style></head>

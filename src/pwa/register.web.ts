@@ -10,6 +10,34 @@ const LINKS = [
     { rel: "apple-touch-icon", href: "/icon-192.png" },
 ];
 
+/**
+ * Detalhes que separam app de site no celular. O react-native-web já cuida do
+ * brilho ao tocar, do touch-action e do text-size-adjust; aqui vai o resto.
+ */
+const ESTILO_DE_APP = `
+/* O puxão para baixo recarregava a página e balançava a tela toda. */
+html, body { overscroll-behavior: none; }
+
+/* Segurar um botão selecionava o texto dele, coisa que app nenhum faz. */
+[tabindex]:not(input):not(textarea) {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+`;
+
+function aplicarEstiloDeApp(): void {
+    if (document.getElementById("panela-app-css")) {
+        return;
+    }
+
+    const estilo = document.createElement("style");
+
+    estilo.id = "panela-app-css";
+    estilo.textContent = ESTILO_DE_APP;
+    document.head.appendChild(estilo);
+}
+
 export function registerPwa(): void {
     if (typeof document === "undefined") {
         return;
@@ -24,6 +52,13 @@ export function registerPwa(): void {
     if (viewport && !viewport.content.includes("viewport-fit")) {
         viewport.content = `${viewport.content}, viewport-fit=cover`;
     }
+
+    /** No Android, faz o teclado encolher a tela em vez de cobrir o rodapé. */
+    if (viewport && !viewport.content.includes("interactive-widget")) {
+        viewport.content = `${viewport.content}, interactive-widget=resizes-content`;
+    }
+
+    aplicarEstiloDeApp();
 
     for (const meta of META) {
         if (!document.querySelector(`meta[name="${meta.name}"]`)) {

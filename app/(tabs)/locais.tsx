@@ -97,7 +97,7 @@ export default function LocaisScreen() {
         <View style={styles.busca}>
             <Icon name="busca" size={18} color={colors.onHeaderSoft} />
             <TextInput
-                style={[type.corpoSm, styles.buscaInput]}
+                style={styles.buscaInput}
                 placeholder="Buscar quadra ou praça"
                 placeholderTextColor={colors.onHeaderSoft}
                 value={busca}
@@ -239,6 +239,9 @@ const criarEstilos = (c: Palette) =>
         backgroundColor: "rgba(255,254,251,0.1)",
     },
     buscaInput: {
+        ...type.corpoSm,
+        /** Abaixo de 16 o Safari dá zoom ao focar e não volta. */
+        fontSize: 16,
         flex: 1,
         color: c.onHeader,
     },

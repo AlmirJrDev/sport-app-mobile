@@ -80,7 +80,7 @@ export default function CaixaMotivo({
             </View>
 
             <TextInput
-                style={[type.corpoSm, styles.campo]}
+                style={styles.campo}
                 value={detalhe}
                 onChangeText={setDetalhe}
                 placeholder="Conte o que aconteceu (opcional)"
@@ -156,6 +156,9 @@ const criarEstilos = (c: Palette) =>
             color: c.canvas,
         },
         campo: {
+            ...type.corpoSm,
+            /** Abaixo de 16 o Safari dá zoom ao focar e não volta. */
+            fontSize: 16,
             minHeight: 72,
             padding: spacing.md,
             borderRadius: radius.sm,
