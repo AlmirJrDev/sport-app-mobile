@@ -3,13 +3,13 @@ import { Link, Redirect, useRouter } from "expo-router";
 import {
     ActivityIndicator,
     Image,
-    Pressable,
     ScrollView,
     StyleSheet,
     Text,
     TextInput,
     View,
 } from "react-native";
+import { Pressable } from "../src/design/toque";
 
 import { AuthError, signIn } from "../src/auth/account";
 import { useReenvio } from "../src/auth/useReenvio";

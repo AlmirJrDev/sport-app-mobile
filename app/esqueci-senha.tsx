@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import {
-    Pressable,
     ScrollView,
     StyleSheet,
     Text,
     TextInput,
     View,
 } from "react-native";
+import { Pressable } from "../src/design/toque";
 
 import {
     AuthError,

@@ -1,4 +1,5 @@
-import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { Pressable } from "../design/toque";
 
 import { useThemedStyles } from "../design/theme";
 import { radius, spacing, type, type Palette } from "../design/tokens";

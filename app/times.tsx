@@ -2,13 +2,13 @@ import { useCallback, useState } from "react";
 import { useFocusEffect, useRouter } from "expo-router";
 import {
     ActivityIndicator,
-    Pressable,
     ScrollView,
     StyleSheet,
     Text,
     TextInput,
     View,
 } from "react-native";
+import { Pressable } from "../src/design/toque";
 
 import { mostrarToast } from "../src/components/Toast";
 import { useTheme, useThemedStyles } from "../src/design/theme";

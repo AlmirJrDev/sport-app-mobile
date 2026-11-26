@@ -3,12 +3,12 @@ import { useFocusEffect, useRouter } from "expo-router";
 import {
     ActivityIndicator,
     Platform,
-    Pressable,
     ScrollView,
     StyleSheet,
     Text,
     View,
 } from "react-native";
+import { Pressable } from "../../src/design/toque";
 
 import { DarkHeader } from "../../src/design/header";
 import { Icon, type IconName } from "../../src/design/icons";

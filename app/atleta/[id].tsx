@@ -3,12 +3,12 @@ import { useLocalSearchParams, useRouter } from "expo-router";
 import {
     ActivityIndicator,
     Image,
-    Pressable,
     ScrollView,
     StyleSheet,
     Text,
     View,
 } from "react-native";
+import { Pressable } from "../../src/design/toque";
 
 import { useTheme, useThemedStyles } from "../../src/design/theme";
 import {

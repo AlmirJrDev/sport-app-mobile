@@ -8,11 +8,11 @@ import {
 import {
     ActivityIndicator,
     Image,
-    Pressable,
     StyleSheet,
     Text,
     View,
 } from "react-native";
+import { Pressable } from "../../src/design/toque";
 
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 

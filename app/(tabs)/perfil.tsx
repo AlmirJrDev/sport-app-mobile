@@ -3,12 +3,12 @@ import { Redirect, useRouter } from "expo-router";
 import {
     ActivityIndicator,
     Image,
-    Pressable,
     ScrollView,
     StyleSheet,
     Text,
     View,
 } from "react-native";
+import { Pressable } from "../../src/design/toque";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { deleteAccount, signOut } from "../../src/auth/account";

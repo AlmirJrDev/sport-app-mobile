@@ -1,6 +1,5 @@
 import type { PropsWithChildren } from "react";
 import {
-    Pressable,
     StyleSheet,
     Text,
     TextInput,
@@ -9,6 +8,7 @@ import {
     type TextInputProps,
     type ViewStyle,
 } from "react-native";
+import { Pressable } from "./toque";
 
 import { useTheme, useThemedStyles } from "./theme";
 import {

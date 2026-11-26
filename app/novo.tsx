@@ -1,13 +1,13 @@
 import { useEffect, useState } from "react";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import {
-    Pressable,
     ScrollView,
     StyleSheet,
     Text,
     TextInput,
     View,
 } from "react-native";
+import { Pressable } from "../src/design/toque";
 
 import GameMap from "../src/components/GameMap";
 import { mostrarToast } from "../src/components/Toast";

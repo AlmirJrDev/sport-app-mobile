@@ -2,11 +2,11 @@ import { useEffect, useRef, useState } from "react";
 import {
     Image,
     PanResponder,
-    Pressable,
     StyleSheet,
     Text,
     View,
 } from "react-native";
+import { Pressable } from "../design/toque";
 
 import { colors, radius, spacing, type } from "../design/tokens";
 import type { PickedImage } from "./pickImage";

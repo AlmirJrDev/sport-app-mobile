@@ -3,12 +3,12 @@ import { useFocusEffect, useRouter } from "expo-router";
 import {
     ActivityIndicator,
     Image,
-    Pressable,
     ScrollView,
     StyleSheet,
     Text,
     View,
 } from "react-native";
+import { Pressable } from "../src/design/toque";
 
 import { mostrarToast } from "../src/components/Toast";
 import { Avatar } from "../src/design/pieces";

@@ -3,12 +3,12 @@ import { Redirect, useLocalSearchParams, useRouter } from "expo-router";
 import {
     ActivityIndicator,
     Image,
-    Pressable,
     ScrollView,
     StyleSheet,
     Text,
     View,
 } from "react-native";
+import { Pressable } from "../src/design/toque";
 
 import { listSports, prettify, type Sport } from "../src/api/catalog";
 import { useSession } from "../src/auth/useSession";

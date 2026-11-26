@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
+import { StyleSheet, Text, TextInput, View } from "react-native";
+import { Pressable } from "../design/toque";
 
 import { useTheme, useThemedStyles } from "../design/theme";
 import { radius, spacing, type, type Palette } from "../design/tokens";

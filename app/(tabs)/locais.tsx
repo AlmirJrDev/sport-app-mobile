@@ -2,13 +2,13 @@ import { useCallback, useState } from "react";
 import { Redirect, useFocusEffect, useRouter } from "expo-router";
 import {
     ActivityIndicator,
-    Pressable,
     ScrollView,
     StyleSheet,
     Text,
     TextInput,
     View,
 } from "react-native";
+import { Pressable } from "../../src/design/toque";
 
 import { useLocationTracking } from "@/hooks/use-location-tracking";
 import { useSession } from "../../src/auth/useSession";
